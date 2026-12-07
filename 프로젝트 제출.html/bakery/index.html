@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>온기 베이커리 (ONGI BAKERY) - 매일 굽는 천연발효빵</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. 상단 헤더 & 네비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="#top">🍞 ONGI BAKERY</a></h1>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="#menu-section">시그니처 메뉴</a></li>
+          <li><a href="#benefit-section">멤버십·할인</a></li>
+          <li><a href="#store-section">매장·가맹점</a></li>
+          <li><a href="#inquiry-section">고객문의</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="login-open-btn" class="login-btn" type="button">로그인</button>
+        <button id="cart-open-btn" class="cart-btn" type="button">
+          장바구니 (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 히어로 배너 -->
+  <section id="top" class="hero">
+    <div class="container hero-content">
+      <span class="badge">오늘 아침 7시 갓 구운 빵</span>
+      <h2>버터의 풍미와 천연 발효종의 깊은 맛</h2>
+      <p>당일 생산·당일 판매 원칙으로 가장 따뜻한 순간의 빵을 전합니다.</p>
+      <a href="#menu-section" class="btn-primary">오늘의 빵 보러가기</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- 2. 본문 - 상품 소개 (총 10종, 회원가 표기) -->
+    <section id="menu-section" class="section">
+      <div class="section-header">
+        <div>
+          <h2>시그니처 메뉴 (10종)</h2>
+          <p id="member-status-banner" class="sub-note">로그인 시 전 품목 <strong>회원 전용 10% 할인가</strong>가 즉시 적용됩니다.</p>
+        </div>
+        <div class="filter-group" role="group" aria-label="빵 카테고리 필터">
+          <button class="filter-btn active" data-category="all">전체</button>
+          <button class="filter-btn" data-category="bread">식사·발효빵</button>
+          <button class="filter-btn" data-category="pastry">페이스트리</button>
+          <button class="filter-btn" data-category="dessert">디저트·케이크</button>
+        </div>
+      </div>
+
+      <!-- JS에서 동적으로 카드 렌더링 -->
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <!-- 3. 본문 - 멤버십 및 제휴 할인 안내 -->
+    <section id="benefit-section" class="section benefit-section">
+      <div class="section-header">
+        <h2>멤버십 & 제휴 할인 혜택</h2>
+        <p>온기 회원 할인 또는 제휴사 바코드 제시 시 즉시 할인이 적용됩니다. (중복 할인 불가)</p>
+      </div>
+
+      <div class="benefit-grid">
+        <article class="benefit-card member">
+          <span class="brand-tag">온기 공식 멤버십</span>
+          <h3>회원 로그인 시 전 품목 10% 할인</h3>
+          <p>온라인 예약 주문 및 매장 바코드 인증 시 상시 10% 즉시 할인</p>
+        </article>
+        <article class="benefit-card kt">
+          <span class="brand-tag">KT 멤버십</span>
+          <h3>VIP 15% / 일반 10% 할인</h3>
+          <p>1만 원 이상 구매 시 1일 1회 적용 (최대 5,000원 한도)</p>
+        </article>
+        <article class="benefit-card skt">
+          <span class="brand-tag">SKT T멤버십</span>
+          <h3>천 원당 100원 할인·적립</h3>
+          <p>VIP/Gold 등급 15% 할인, Silver 등급 10% 할인</p>
+        </article>
+        <article class="benefit-card happy">
+          <span class="brand-tag">매장 자체 이벤트</span>
+          <h3>이브닝 해피아워 30% OFF</h3>
+          <p>매일 저녁 8시 이후 당일 생산 잔여 제품 마감 할인</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. 본문 - 매장 정보 및 가맹점 안내 -->
+    <section id="store-section" class="section">
+      <div class="section-header">
+        <h2>직영점 및 가맹점 안내</h2>
+        <div class="store-tabs">
+          <button class="store-tab active" data-region="all">전체 매장 (4)</button>
+          <button class="store-tab" data-region="main">본점·직영</button>
+          <button class="store-tab" data-region="franchise">가맹점</button>
+        </div>
+      </div>
+
+      <div id="store-list" class="store-grid"></div>
+
+      <!-- 가맹 문의 안내 배너 (별도 새 창 페이지로 연결) -->
+      <div class="franchise-banner">
+        <div>
+          <h3>온기 베이커리 가맹 개설 안내</h3>
+          <p>본사 제빵 교육 및 생지 공급 시스템으로 초보자도 안정적인 매장 운영이 가능합니다. (가맹 상담: xxx-xxxx-xxxx)</p>
+        </div>
+        <a href="franchise.html" target="_blank" rel="noopener noreferrer" class="btn-outline">가맹 절차 보기 (새 창) ↗</a>
+      </div>
+    </section>
+
+    <!-- 5. 본문 - 고객 문의 및 단체 주문 접수 -->
+    <section id="inquiry-section" class="section">
+      <div class="section-header">
+        <h2>고객 문의 & 단체 예약 상담</h2>
+        <p>케이크 예약, 단체 간식 주문, 가맹 상담 등 궁금한 내용을 남겨주세요.</p>
+      </div>
+
+      <div class="inquiry-wrap">
+        <form id="inquiry-form" class="inquiry-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="inq-type">문의 유형</label>
+              <select id="inq-type" required>
+                <option value="단체 주문 문의">단체 주문 문의</option>
+                <option value="케이크 예약">홀케이크 예약 문의</option>
+                <option value="가맹 개설 상담">가맹 개설 상담</option>
+                <option value="매장 이용 문의">매장 이용 및 기타 문의</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="inq-name">작성자 성함</label>
+              <input type="text" id="inq-name" placeholder="예: 홍길동" required />
+            </div>
+            <div class="form-group">
+              <label for="inq-phone">연락처</label>
+              <input type="text" id="inq-phone" placeholder="예: 010-xxxx-xxxx" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="inq-content">문의 내용</label>
+            <textarea id="inq-content" rows="4" placeholder="원하시는 픽업 날짜, 수량 또는 문의 사항을 적어주세요." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">문의 접수하기</button>
+        </form>
+
+        <!-- 접수된 문의 내역 실시간 확인 리스트 -->
+        <div class="inquiry-history">
+          <h3>최근 접수된 문의 내역</h3>
+          <ul id="inquiry-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. 하단 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>온기 베이커리 (ONGI BAKERY)</strong>
+        <p>대표자: 홍길동 | 사업자등록번호: xxx-xx-xxxxx | 본사: 경상북도 안동시 경동로 1375</p>
+        <p>고객센터 및 가맹문의: xxx-xxxx-xxxx (평일 09:00 ~ 18:00)</p>
+      </div>
+      <p class="copyright">&copy; 2026 ONGI BAKERY. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 회원 로그인 모달 -->
+  <div id="login-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="login-title">
+      <div class="modal-header">
+        <h3 id="login-title">온기 멤버십 로그인</h3>
+        <button id="login-close-btn" type="button" aria-label="닫기">✕</button>
+      </div>
+      <form id="login-form" class="modal-body">
+        <p class="modal-desc">로그인 시 모든 빵 상품에 <strong>회원 전용 10% 할인가</strong>가 즉시 표시·적용됩니다.</p>
+        <div class="form-group">
+          <label for="user-id">아이디</label>
+          <input type="text" id="user-id" placeholder="아이디 입력 (예: breadlover)" required />
+        </div>
+        <div class="form-group">
+          <label for="user-pw">비밀번호</label>
+          <input type="password" id="user-pw" placeholder="비밀번호 입력" required />
+        </div>
+        <button type="submit" class="btn-primary full-width">로그인하고 10% 할인받기</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 장바구니 & 멤버십 할인 계산 사이드 모달 -->
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>장바구니 & 할인 계산기</h3>
+      <button id="cart-close-btn" type="button" aria-label="닫기">✕</button>
+    </div>
+    <ul id="cart-items" class="cart-items"></ul>
+    <div class="cart-footer">
+      <label for="discount-select">할인 혜택 선택:</label>
+      <select id="discount-select">
+        <option value="0">할인 미적용 (0%)</option>
+        <option value="0.10">온기 베이커리 회원 할인 (10% 할인)</option>
+        <option value="0.15">KT 멤버십 VIP (15% 할인)</option>
+        <option value="0.10">KT / SKT 일반 멤버십 (10% 할인)</option>
+        <option value="0.30">이브닝 해피아워 (30% 할인)</option>
+      </select>
+      <div class="price-summary">
+        <p>상품 합계: <span id="subtotal-price">0</span>원</p>
+        <p class="discount-text">할인 금액: -<span id="discount-price">0</span>원</p>
+        <p class="total-text">최종 결제예정금액: <strong id="final-price">0</strong>원</p>
+      </div>
+      <button id="checkout-btn" class="btn-primary full-width" type="button">예약 주문하기</button>
+    </div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>
