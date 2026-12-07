@@ -1,1 +1,1511 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>온기 베이커리 창업·가맹 안내 | ONGI BAKERY FRANCHISE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 가맹 전용 서브페이지 헤더 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">🍞 ONGI BAKERY <span class="sub-logo">창업·가맹센터</span></a></h1>
+      <nav class="main-nav" aria-label="가맹 메뉴">
+        <ul>
+          <li><a href="#step-section">개설 절차</a></li>
+          <li><a href="#cost-section">예상 창업비용</a></li>
+          <li><a href="#consult-section">가맹 상담신청</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="cart-btn" onclick="window.close()">창 닫기 ✕</button>
+    </div>
+  </header>
+
+  <!-- 가맹 히어로 배너 -->
+  <section class="hero franchise-hero">
+    <div class="container hero-content">
+      <span class="badge">2026 예비 창업자 모집</span>
+      <h2>매일 아침 동네를 채우는 따뜻한 빵집, 온기 베이커리</h2>
+      <p>본사 콜드체인 냉동생지 공급과 2주 집중 제빵 교육으로 초보 창업자도 쉽게 운영할 수 있습니다.</p>
+      <a href="#consult-section" class="btn-primary">무료 가맹 상담 신청하기</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- 1. 6단계 가맹 개설 절차 -->
+    <section id="step-section" class="section">
+      <div class="section-header">
+        <h2>가맹 개설 6단계 절차</h2>
+        <p>상담부터 오픈까지 약 4주~5주가 소요됩니다.</p>
+      </div>
+
+      <div class="step-grid">
+        <article class="step-card">
+          <span class="step-num">STEP 01</span>
+          <h3>가맹 상담 및 브랜드 안내</h3>
+          <p>전화 또는 온라인 접수를 통해 희망 지역과 예상 투자 규모를 상담합니다.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">STEP 02</span>
+          <h3>상권 분석 및 점포 선정</h3>
+          <p>본사 점포개발팀이 유동인구, 배후 세대수, 경쟁 매장을 정밀 분석합니다.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">STEP 03</span>
+          <h3>가맹 계약 체결</h3>
+          <p>정보공개서 제공 후 14일 숙려기간을 거쳐 정식 가맹 계약을 체결합니다.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">STEP 04</span>
+          <h3>인테리어 및 설비 시공</h3>
+          <p>온기 베이커리 표준 매뉴얼에 맞춘 감성 인테리어와 데크오븐·발효기를 설치합니다.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">STEP 05</span>
+          <h3>본사 아카데미 제빵·운영 교육</h3>
+          <p>성형·발효·소성 실습과 POS, 재고·위생 관리 교육을 2주간 이수합니다.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">STEP 06</span>
+          <h3>가오픈 및 그랜드 오픈</h3>
+          <p>슈퍼바이저가 3일간 현장에 상주하며 오픈 프로모션과 초기 운영을 지원합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. 예상 창업 비용 표 -->
+    <section id="cost-section" class="section">
+      <div class="section-header">
+        <h2>표준 예상 창업 비용 (15평 기준)</h2>
+        <p>VAT 별도 금액이며, 점포 임대 보증금 및 권리금은 제외된 기준입니다.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="cost-table">
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th>세부 내역</th>
+              <th>금액 (만 원)</th>
+              <th>비고</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>가맹비</td>
+              <td>상표 사용권 및 영업 노하우 제공</td>
+              <td>500</td>
+              <td>선착순 10호점 면제</td>
+            </tr>
+            <tr>
+              <td>교육비</td>
+              <td>본사 제빵 아카데미 2주 실습 및 매뉴얼</td>
+              <td>300</td>
+              <td>2인 기준</td>
+            </tr>
+            <tr>
+              <td>인테리어</td>
+              <td>내·외부 목공, 도장, 조명, 사인물 일체</td>
+              <td>2,700</td>
+              <td>평당 180만 원 기준</td>
+            </tr>
+            <tr>
+              <td>주방·제빵 설비</td>
+              <td>데크오븐, 도우컨디셔너, 쇼케이스, POS 등</td>
+              <td>2,500</td>
+              <td>리스/할부 가능</td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="2"><strong>합계 (예상 투자비)</strong></td>
+              <td><strong>6,000만 원</strong></td>
+              <td>가맹비 면제 시 5,500만 원</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. 가맹 상담 신청 폼 -->
+    <section id="consult-section" class="section">
+      <div class="section-header">
+        <h2>가맹 개설 온라인 상담 신청</h2>
+        <p>연락처를 남겨주시면 본사 창업 담당자가 영업일 기준 24시간 이내에 연락드립니다.</p>
+      </div>
+
+      <form id="franchise-consult-form" class="inquiry-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fc-name">신청자 성함</label>
+            <input type="text" id="fc-name" placeholder="예: 홍길동" required />
+          </div>
+          <div class="form-group">
+            <label for="fc-phone">연락처</label>
+            <input type="text" id="fc-phone" placeholder="예: 010-xxxx-xxxx" required />
+          </div>
+          <div class="form-group">
+            <label for="fc-region">창업 희망 지역</label>
+            <input type="text" id="fc-region" placeholder="예: 경북 안동시 / 서울 성동구" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="fc-memo">점포 보유 여부 및 문의 사항</label>
+          <textarea id="fc-memo" rows="3" placeholder="점포 보유 여부, 희망 평수, 예상 창업 시기 등을 적어주세요." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">가맹 상담 신청 접수</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>온기 베이커리 가맹사업본부 (ONGI BAKERY)</strong>
+        <p>대표자: 홍길동 | 사업자등록번호: xxx-xx-xxxxx | 본사: 경상북도 안동시 경동로 1375</p>
+        <p>가맹 직통 상담전화: xxx-xxxx-xxxx (평일 09:00 ~ 18:00)</p>
+      </div>
+      <p class="copyright">&copy; 2026 ONGI BAKERY. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('franchise-consult-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('fc-name').value.trim();
+      const region = document.getElementById('fc-region').value.trim();
+      alert(`${name}님 (${region} 희망), 가맹 개설 상담 신청이 완료되었습니다!\n본사 담당자가 확인 후 연락드리겠습니다.`);
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>온기 베이커리 (ONGI BAKERY) - 매일 굽는 천연발효빵</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. 상단 헤더 & 네비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="#top">🍞 ONGI BAKERY</a></h1>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="#menu-section">시그니처 메뉴</a></li>
+          <li><a href="#benefit-section">멤버십·할인</a></li>
+          <li><a href="#store-section">매장·가맹점</a></li>
+          <li><a href="#inquiry-section">고객문의</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="login-open-btn" class="login-btn" type="button">로그인</button>
+        <button id="cart-open-btn" class="cart-btn" type="button">
+          장바구니 (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 히어로 배너 -->
+  <section id="top" class="hero">
+    <div class="container hero-content">
+      <span class="badge">오늘 아침 7시 갓 구운 빵</span>
+      <h2>버터의 풍미와 천연 발효종의 깊은 맛</h2>
+      <p>당일 생산·당일 판매 원칙으로 가장 따뜻한 순간의 빵을 전합니다.</p>
+      <a href="#menu-section" class="btn-primary">오늘의 빵 보러가기</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- 2. 본문 - 상품 소개 (총 10종, 회원가 표기) -->
+    <section id="menu-section" class="section">
+      <div class="section-header">
+        <div>
+          <h2>시그니처 메뉴 (10종)</h2>
+          <p id="member-status-banner" class="sub-note">로그인 시 전 품목 <strong>회원 전용 10% 할인가</strong>가 즉시 적용됩니다.</p>
+        </div>
+        <div class="filter-group" role="group" aria-label="빵 카테고리 필터">
+          <button class="filter-btn active" data-category="all">전체</button>
+          <button class="filter-btn" data-category="bread">식사·발효빵</button>
+          <button class="filter-btn" data-category="pastry">페이스트리</button>
+          <button class="filter-btn" data-category="dessert">디저트·케이크</button>
+        </div>
+      </div>
+
+      <!-- JS에서 동적으로 카드 렌더링 -->
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <!-- 3. 본문 - 멤버십 및 제휴 할인 안내 -->
+    <section id="benefit-section" class="section benefit-section">
+      <div class="section-header">
+        <h2>멤버십 & 제휴 할인 혜택</h2>
+        <p>온기 회원 할인 또는 제휴사 바코드 제시 시 즉시 할인이 적용됩니다. (중복 할인 불가)</p>
+      </div>
+
+      <div class="benefit-grid">
+        <article class="benefit-card member">
+          <span class="brand-tag">온기 공식 멤버십</span>
+          <h3>회원 로그인 시 전 품목 10% 할인</h3>
+          <p>온라인 예약 주문 및 매장 바코드 인증 시 상시 10% 즉시 할인</p>
+        </article>
+        <article class="benefit-card kt">
+          <span class="brand-tag">KT 멤버십</span>
+          <h3>VIP 15% / 일반 10% 할인</h3>
+          <p>1만 원 이상 구매 시 1일 1회 적용 (최대 5,000원 한도)</p>
+        </article>
+        <article class="benefit-card skt">
+          <span class="brand-tag">SKT T멤버십</span>
+          <h3>천 원당 100원 할인·적립</h3>
+          <p>VIP/Gold 등급 15% 할인, Silver 등급 10% 할인</p>
+        </article>
+        <article class="benefit-card happy">
+          <span class="brand-tag">매장 자체 이벤트</span>
+          <h3>이브닝 해피아워 30% OFF</h3>
+          <p>매일 저녁 8시 이후 당일 생산 잔여 제품 마감 할인</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. 본문 - 매장 정보 및 가맹점 안내 -->
+    <section id="store-section" class="section">
+      <div class="section-header">
+        <h2>직영점 및 가맹점 안내</h2>
+        <div class="store-tabs">
+          <button class="store-tab active" data-region="all">전체 매장 (4)</button>
+          <button class="store-tab" data-region="main">본점·직영</button>
+          <button class="store-tab" data-region="franchise">가맹점</button>
+        </div>
+      </div>
+
+      <div id="store-list" class="store-grid"></div>
+
+      <!-- 가맹 문의 안내 배너 (별도 새 창 페이지로 연결) -->
+      <div class="franchise-banner">
+        <div>
+          <h3>온기 베이커리 가맹 개설 안내</h3>
+          <p>본사 제빵 교육 및 생지 공급 시스템으로 초보자도 안정적인 매장 운영이 가능합니다. (가맹 상담: xxx-xxxx-xxxx)</p>
+        </div>
+        <a href="franchise.html" target="_blank" rel="noopener noreferrer" class="btn-outline">가맹 절차 보기 (새 창) ↗</a>
+      </div>
+    </section>
+
+    <!-- 5. 본문 - 고객 문의 및 단체 주문 접수 -->
+    <section id="inquiry-section" class="section">
+      <div class="section-header">
+        <h2>고객 문의 & 단체 예약 상담</h2>
+        <p>케이크 예약, 단체 간식 주문, 가맹 상담 등 궁금한 내용을 남겨주세요.</p>
+      </div>
+
+      <div class="inquiry-wrap">
+        <form id="inquiry-form" class="inquiry-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="inq-type">문의 유형</label>
+              <select id="inq-type" required>
+                <option value="단체 주문 문의">단체 주문 문의</option>
+                <option value="케이크 예약">홀케이크 예약 문의</option>
+                <option value="가맹 개설 상담">가맹 개설 상담</option>
+                <option value="매장 이용 문의">매장 이용 및 기타 문의</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="inq-name">작성자 성함</label>
+              <input type="text" id="inq-name" placeholder="예: 홍길동" required />
+            </div>
+            <div class="form-group">
+              <label for="inq-phone">연락처</label>
+              <input type="text" id="inq-phone" placeholder="예: 010-xxxx-xxxx" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="inq-content">문의 내용</label>
+            <textarea id="inq-content" rows="4" placeholder="원하시는 픽업 날짜, 수량 또는 문의 사항을 적어주세요." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">문의 접수하기</button>
+        </form>
+
+        <!-- 접수된 문의 내역 실시간 확인 리스트 -->
+        <div class="inquiry-history">
+          <h3>최근 접수된 문의 내역</h3>
+          <ul id="inquiry-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. 하단 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>온기 베이커리 (ONGI BAKERY)</strong>
+        <p>대표자: 홍길동 | 사업자등록번호: xxx-xx-xxxxx | 본사: 경상북도 안동시 경동로 1375</p>
+        <p>고객센터 및 가맹문의: xxx-xxxx-xxxx (평일 09:00 ~ 18:00)</p>
+      </div>
+      <p class="copyright">&copy; 2026 ONGI BAKERY. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 회원 로그인 모달 -->
+  <div id="login-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="login-title">
+      <div class="modal-header">
+        <h3 id="login-title">온기 멤버십 로그인</h3>
+        <button id="login-close-btn" type="button" aria-label="닫기">✕</button>
+      </div>
+      <form id="login-form" class="modal-body">
+        <p class="modal-desc">로그인 시 모든 빵 상품에 <strong>회원 전용 10% 할인가</strong>가 즉시 표시·적용됩니다.</p>
+        <div class="form-group">
+          <label for="user-id">아이디</label>
+          <input type="text" id="user-id" placeholder="아이디 입력 (예: breadlover)" required />
+        </div>
+        <div class="form-group">
+          <label for="user-pw">비밀번호</label>
+          <input type="password" id="user-pw" placeholder="비밀번호 입력" required />
+        </div>
+        <button type="submit" class="btn-primary full-width">로그인하고 10% 할인받기</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 장바구니 & 멤버십 할인 계산 사이드 모달 -->
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>장바구니 & 할인 계산기</h3>
+      <button id="cart-close-btn" type="button" aria-label="닫기">✕</button>
+    </div>
+    <ul id="cart-items" class="cart-items"></ul>
+    <div class="cart-footer">
+      <label for="discount-select">할인 혜택 선택:</label>
+      <select id="discount-select">
+        <option value="0">할인 미적용 (0%)</option>
+        <option value="0.10">온기 베이커리 회원 할인 (10% 할인)</option>
+        <option value="0.15">KT 멤버십 VIP (15% 할인)</option>
+        <option value="0.10">KT / SKT 일반 멤버십 (10% 할인)</option>
+        <option value="0.30">이브닝 해피아워 (30% 할인)</option>
+      </select>
+      <div class="price-summary">
+        <p>상품 합계: <span id="subtotal-price">0</span>원</p>
+        <p class="discount-text">할인 금액: -<span id="discount-price">0</span>원</p>
+        <p class="total-text">최종 결제예정금액: <strong id="final-price">0</strong>원</p>
+      </div>
+      <button id="checkout-btn" class="btn-primary full-width" type="button">예약 주문하기</button>
+    </div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>
+// 1. 실제 베이커리 고화질 이미지가 적용된 메뉴 데이터 (총 10종)
+const PRODUCTS = [
+  {
+    id: 1,
+    name: '시오 소금빵',
+    category: 'bread',
+    tag: 'BEST 1위',
+    price: 3300,
+    desc: '프랑스산 고메버터와 안데스 빙하소금으로 구워 겉바속촉한 시그니처 빵',
+    image: 'https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 2,
+    name: '이즈니 버터 크루아상',
+    category: 'pastry',
+    tag: '인기',
+    price: 4200,
+    desc: '27겹의 얇은 페이스트리 결이 살아있는 정통 프랑스식 크루아상',
+    image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 3,
+    name: '통단팥 브리오슈',
+    category: 'bread',
+    tag: '스테디셀러',
+    price: 3500,
+    desc: '직접 끓인 국내산 팥앙금과 호두를 아낌없이 채운 클래식 단팥빵',
+    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 4,
+    name: '발효 탕종 우유식빵',
+    category: 'bread',
+    tag: '당일생산',
+    price: 5500,
+    desc: '100% 국내산 1등급 우유와 탕종 반죽으로 다음 날까지 촉촉한 식빵',
+    image: 'https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 5,
+    name: '다크 초코칩 머핀',
+    category: 'dessert',
+    tag: '달콤추천',
+    price: 3800,
+    desc: '벨기에산 다크 초콜릿 청크가 듬뿍 박혀 아메리카노와 어울리는 머핀',
+    image: 'https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 6,
+    name: '딸기 생크림 홀케이크',
+    category: 'dessert',
+    tag: '예약인기',
+    price: 29000,
+    desc: '동물성 100% 생크림과 제철 생딸기를 층층이 올린 수제 케이크',
+    image: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 7,
+    name: '갈릭 바게트 러스크',
+    category: 'bread',
+    tag: '바삭고소',
+    price: 4500,
+    desc: '천연 발효 바게트에 국내산 마늘 버터 소스를 듬뿍 발라 구운 바게트',
+    image: 'https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 8,
+    name: '시나몬 롤 데니쉬',
+    category: 'pastry',
+    tag: '신메뉴',
+    price: 4600,
+    desc: '향긋한 실론 시나몬 슈가와 크림치즈 글레이즈를 얹은 결이 살아있는 롤',
+    image: 'https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 9,
+    name: '무화과 호밀 사워도우',
+    category: 'bread',
+    tag: '건강빵',
+    price: 6200,
+    desc: '설탕과 버터 없이 천연 발효종과 건무화과, 호두를 넣어 구운 건강 식사빵',
+    image: 'https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 10,
+    name: '에그 바닐라 타르트',
+    category: 'dessert',
+    tag: '오후간식',
+    price: 3600,
+    desc: '바삭한 퍼프 페이스트리 쉘 속에 마다가스카르 바닐라빈 커스터드를 채운 타르트',
+    image: 'https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=800&q=80'
+  }
+];
+
+// 2. 직영점 및 가맹점 데이터
+const STORES = [
+  {
+    name: '안동 중앙본점',
+    type: 'main',
+    typeLabel: '본점 · 직영',
+    address: '경북 안동시 경동로 1375 (송천동)',
+    hours: '매일 07:30 - 22:00',
+    phone: '054-xxx-xxxx'
+  },
+  {
+    name: '서울 성수 연무장점',
+    type: 'main',
+    typeLabel: '직영점',
+    address: '서울 성동구 연무장길 45 1층',
+    hours: '매일 08:00 - 22:30',
+    phone: '02-xxx-xxxx'
+  },
+  {
+    name: '대구 동성로 가맹점',
+    type: 'franchise',
+    typeLabel: '가맹점',
+    address: '대구 중구 동성로2길 28',
+    hours: '매일 08:00 - 22:00',
+    phone: '053-xxx-xxxx'
+  },
+  {
+    name: '부산 서면 전포가맹점',
+    type: 'franchise',
+    typeLabel: '가맹점',
+    address: '부산 부산진구 전포대로 199',
+    hours: '매일 08:30 - 22:00',
+    phone: '051-xxx-xxxx'
+  }
+];
+
+// 초기 샘플 문의 데이터
+const INQUIRIES = [
+  {
+    type: '단체 주문 문의',
+    name: '김*수',
+    content: '이번 주 금요일 오전 10시 소금빵 30개 단체 픽업 가능할까요?',
+    status: '답변완료'
+  },
+  {
+    type: '케이크 예약',
+    name: '이*연',
+    content: '딸기 생크림 홀케이크 레터링 문구 추가 문의드립니다.',
+    status: '접수완료'
+  }
+];
+
+let cart = [];
+let currentUser = null;
+let currentCategory = 'all';
+
+// 상품 목록 렌더링 (로그인 상태에 따라 회원 10% 할인가 즉시 표시)
+function renderProducts(category = currentCategory) {
+  currentCategory = category;
+  const grid = document.getElementById('product-grid');
+  const filtered = category === 'all'
+    ? PRODUCTS
+    : PRODUCTS.filter(item => item.category === category);
+
+  grid.innerHTML = filtered.map(item => {
+    const memberPrice = Math.floor(item.price * 0.9);
+    const priceHtml = currentUser
+      ? `<div class="price-box">
+           <span class="orig-price">${item.price.toLocaleString()}원</span>
+           <span class="price"><span class="member-badge">회원가</span>${memberPrice.toLocaleString()}원</span>
+         </div>`
+      : `<div class="price-box">
+           <span class="price">${item.price.toLocaleString()}원</span>
+         </div>`;
+
+    return `
+      <article class="product-card">
+        <div class="product-img-wrap">
+          <img src="${item.image}" alt="${item.name}" loading="lazy" />
+          <span class="product-tag">${item.tag}</span>
+        </div>
+        <div class="product-body">
+          <h3>${item.name}</h3>
+          <p class="product-desc">${item.desc}</p>
+          <div class="product-bottom">
+            ${priceHtml}
+            <button class="add-btn" type="button" onclick="addToCart(${item.id})">담기</button>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+// 매장 목록 렌더링
+function renderStores(region = 'all') {
+  const list = document.getElementById('store-list');
+  const filtered = region === 'all'
+    ? STORES
+    : STORES.filter(store => store.type === region);
+
+  list.innerHTML = filtered.map(store => `
+    <article class="store-card">
+      <span class="store-type">${store.typeLabel}</span>
+      <h3>${store.name}</h3>
+      <p>📍 ${store.address}</p>
+      <p>🕒 ${store.hours}</p>
+      <p>📞 ${store.phone}</p>
+    </article>
+  `).join('');
+}
+
+// 고객 문의 내역 렌더링
+function renderInquiries() {
+  const list = document.getElementById('inquiry-list');
+  list.innerHTML = INQUIRIES.map(inq => `
+    <li class="inquiry-item">
+      <div class="inquiry-item-top">
+        <span>[${inq.type}] ${inq.name}</span>
+        <span class="status-badge">${inq.status}</span>
+      </div>
+      <p>${inq.content}</p>
+    </li>
+  `).join('');
+}
+
+// 장바구니 담기
+function addToCart(productId) {
+  const product = PRODUCTS.find(p => p.id === productId);
+  const existing = cart.find(c => c.id === productId);
+
+  if (existing) {
+    existing.qty += 1;
+  } else {
+    cart.push({ ...product, qty: 1 });
+  }
+  updateCartUI();
+}
+
+// 장바구니 수량 삭제
+function removeFromCart(productId) {
+  cart = cart.filter(item => item.id !== productId);
+  updateCartUI();
+}
+
+// 장바구니 및 멤버십 할인 금액 계산
+function updateCartUI() {
+  const countEl = document.getElementById('cart-count');
+  const itemsEl = document.getElementById('cart-items');
+  const subtotalEl = document.getElementById('subtotal-price');
+  const discountEl = document.getElementById('discount-price');
+  const finalEl = document.getElementById('final-price');
+  const rate = parseFloat(document.getElementById('discount-select').value);
+
+  const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  const discount = Math.floor(subtotal * rate);
+  const finalPrice = subtotal - discount;
+
+  countEl.textContent = totalQty;
+  subtotalEl.textContent = subtotal.toLocaleString();
+  discountEl.textContent = discount.toLocaleString();
+  finalEl.textContent = finalPrice.toLocaleString();
+
+  if (cart.length === 0) {
+    itemsEl.innerHTML = '<li style="color:#6e625d; text-align:center; padding:30px 0;">장바구니가 비어 있습니다.</li>';
+    return;
+  }
+
+  itemsEl.innerHTML = cart.map(item => `
+    <li class="cart-item">
+      <div>
+        <strong>${item.name}</strong> x ${item.qty}개<br />
+        <span>${(item.price * item.qty).toLocaleString()}원</span>
+      </div>
+      <button type="button" onclick="removeFromCart(${item.id})" style="border:none; background:none; color:#d32f2f; cursor:pointer;">삭제</button>
+    </li>
+  `).join('');
+}
+
+// 이벤트 바인딩
+document.addEventListener('DOMContentLoaded', () => {
+  renderProducts();
+  renderStores();
+  renderInquiries();
+  updateCartUI();
+
+  // 메뉴 카테고리 필터
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderProducts(btn.dataset.category);
+    });
+  });
+
+  // 매장 지역/구분 탭
+  document.querySelectorAll('.store-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.store-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      renderStores(tab.dataset.region);
+    });
+  });
+
+  // 로그인 모달 제어
+  const loginModal = document.getElementById('login-modal');
+  const loginOpenBtn = document.getElementById('login-open-btn');
+  const loginCloseBtn = document.getElementById('login-close-btn');
+  const statusBanner = document.getElementById('member-status-banner');
+
+  loginOpenBtn.addEventListener('click', () => {
+    if (currentUser) {
+      if (confirm(`${currentUser}님, 로그아웃 하시겠습니까?`)) {
+        currentUser = null;
+        loginOpenBtn.textContent = '로그인';
+        loginOpenBtn.classList.remove('logged-in');
+        statusBanner.innerHTML = '로그인 시 전 품목 <strong>회원 전용 10% 할인가</strong>가 즉시 적용됩니다.';
+        statusBanner.classList.remove('active-member');
+        document.getElementById('discount-select').value = '0';
+        renderProducts();
+        updateCartUI();
+      }
+      return;
+    }
+    loginModal.classList.add('open');
+  });
+
+  loginCloseBtn.addEventListener('click', () => loginModal.classList.remove('open'));
+  loginModal.addEventListener('click', (e) => {
+    if (e.target === loginModal) loginModal.classList.remove('open');
+  });
+
+  // 로그인 폼 제출
+  document.getElementById('login-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const userId = document.getElementById('user-id').value.trim();
+    if (!userId) return;
+
+    currentUser = userId;
+    loginOpenBtn.textContent = `${currentUser}님 (10%↓)`;
+    loginOpenBtn.classList.add('logged-in');
+    loginModal.classList.remove('open');
+
+    statusBanner.innerHTML = `✨ <strong>${currentUser}님</strong> 환영합니다! 전 메뉴에 <strong>회원 전용 10% 할인가</strong>가 적용 중입니다.`;
+    statusBanner.classList.add('active-member');
+
+    // 메뉴 카드 가격 즉시 회원가로 재렌더링 및 장바구니 10% 자동 적용
+    renderProducts();
+    document.getElementById('discount-select').value = '0.10';
+    updateCartUI();
+  });
+
+  // 고객 문의 폼 제출
+  document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const type = document.getElementById('inq-type').value;
+    const rawName = document.getElementById('inq-name').value.trim();
+    const content = document.getElementById('inq-content').value.trim();
+
+    const maskedName = rawName.length >= 2
+      ? rawName[0] + '*' + rawName.slice(2)
+      : rawName;
+
+    INQUIRIES.unshift({
+      type,
+      name: maskedName,
+      content,
+      status: '접수완료'
+    });
+
+    renderInquiries();
+    e.target.reset();
+    alert('문의가 정상적으로 접수되었습니다. 담당자 확인 후 연락드리겠습니다.');
+  });
+
+  // 장바구니 열기/닫기
+  const drawer = document.getElementById('cart-drawer');
+  document.getElementById('cart-open-btn').addEventListener('click', () => drawer.classList.add('open'));
+  document.getElementById('cart-close-btn').addEventListener('click', () => drawer.classList.remove('open'));
+
+  // 할인율 변경 시 즉시 재계산
+  document.getElementById('discount-select').addEventListener('change', updateCartUI);
+
+  // 예약 주문 버튼
+  document.getElementById('checkout-btn').addEventListener('click', () => {
+    if (cart.length === 0) {
+      alert('장바구니에 빵을 먼저 담아주세요.');
+      return;
+    }
+    const orderUser = currentUser ? `${currentUser}님 ` : '';
+    alert(`${orderUser}총 ${document.getElementById('final-price').textContent}원 픽업 예약이 접수되었습니다!`);
+    cart = [];
+    updateCartUI();
+    drawer.classList.remove('open');
+  });
+});
+:root {
+  --bg-cream: #fdfbf7;
+  --surface: #ffffff;
+  --brown-dark: #3e2723;
+  --brown-main: #6d4c41;
+  --accent-gold: #d9822b;
+  --text-main: #2c221e;
+  --text-muted: #6e625d;
+  --border-light: #eadfd5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 상단 헤더 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid var(--border-light);
+  backdrop-filter: blur(6px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.logo a {
+  text-decoration: none;
+  color: var(--brown-dark);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.sub-logo {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+  margin-left: 6px;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover {
+  color: var(--accent-gold);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-btn {
+  background: var(--surface);
+  color: var(--brown-dark);
+  border: 1.5px solid var(--brown-dark);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-btn.logged-in {
+  background: #f3e7d8;
+  border-color: var(--accent-gold);
+}
+
+.cart-btn {
+  background: var(--brown-dark);
+  color: #fff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* 히어로 배너 */
+.hero {
+  background: linear-gradient(rgba(44, 34, 30, 0.55), rgba(44, 34, 30, 0.55)),
+    url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  color: #fff;
+  padding: 95px 0;
+  text-align: center;
+}
+
+.franchise-hero {
+  background: linear-gradient(rgba(44, 34, 30, 0.65), rgba(44, 34, 30, 0.65)),
+    url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--accent-gold);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.hero h2 {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+  opacity: 0.92;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--accent-gold);
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* 공통 섹션 */
+.section {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.section-header h2 {
+  font-size: 1.65rem;
+  color: var(--brown-dark);
+}
+
+.sub-note {
+  font-size: 0.9rem;
+  color: var(--brown-main);
+  margin-top: 4px;
+}
+
+.sub-note.active-member {
+  color: #b85d00;
+  font-weight: 600;
+}
+
+/* 필터 버튼 */
+.filter-group, .store-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn, .store-tab {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.filter-btn.active, .store-tab.active {
+  background: var(--brown-dark);
+  color: #fff;
+  border-color: var(--brown-dark);
+}
+
+/* 빵 상품 카드 그리드 */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(62, 39, 35, 0.08);
+}
+
+.product-img-wrap {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  background: #f3ece4;
+}
+
+.product-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(62, 39, 35, 0.88);
+  color: #fff;
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.product-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.product-body h3 {
+  font-size: 1.12rem;
+  margin-bottom: 6px;
+}
+
+.product-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.orig-price {
+  font-size: 0.8rem;
+  color: #9e918b;
+  text-decoration: line-through;
+}
+
+.member-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  background: #fff3e0;
+  color: #d9822b;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-right: 4px;
+}
+
+.price {
+  font-weight: 800;
+  font-size: 1.08rem;
+  color: var(--brown-dark);
+}
+
+.add-btn {
+  background: var(--brown-main);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: var(--accent-gold);
+}
+
+/* 제휴 할인 카드 */
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.benefit-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-left: 5px solid var(--brown-main);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.benefit-card.member { border-left-color: #d9822b; background: #fffaf3; }
+.benefit-card.kt { border-left-color: #e60012; }
+.benefit-card.skt { border-left-color: #ea002c; }
+.benefit-card.happy { border-left-color: #2e7d32; }
+
+.brand-tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--brown-main);
+  margin-bottom: 6px;
+}
+
+.benefit-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.benefit-card p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* 매장 & 가맹점 안내 */
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.store-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.store-type {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: #f3e7d8;
+  color: var(--brown-dark);
+  margin-bottom: 8px;
+}
+
+.store-card h3 {
+  margin-bottom: 8px;
+}
+
+.store-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.franchise-banner {
+  background: #f5ede3;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-outline {
+  display: inline-block;
+  text-decoration: none;
+  background: #fff;
+  border: 1.5px solid var(--brown-dark);
+  color: var(--brown-dark);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background: var(--brown-dark);
+  color: #fff;
+}
+
+/* 가맹 서브페이지 전용 스타일 */
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.step-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.step-num {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #fff;
+  background: var(--accent-gold);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.step-card h3 {
+  margin-bottom: 8px;
+  color: var(--brown-dark);
+}
+
+.step-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+}
+
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.94rem;
+}
+
+.cost-table th, .cost-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.cost-table th {
+  background: #f5ede3;
+  color: var(--brown-dark);
+}
+
+.cost-table .total-row {
+  background: #fff8ee;
+}
+
+/* 고객 문의 섹션 */
+.inquiry-wrap {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 820px) {
+  .inquiry-wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+.inquiry-form, .inquiry-history {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--brown-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.inquiry-history h3 {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+  color: var(--brown-dark);
+}
+
+#inquiry-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inquiry-item {
+  background: var(--bg-cream);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 0.88rem;
+}
+
+.inquiry-item-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.status-badge {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.76rem;
+}
+
+/* 로그인 모달 */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 250;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-box {
+  background: #fff;
+  width: 380px;
+  max-width: 92vw;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.modal-body {
+  padding: 20px;
+}
+
+.modal-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* 장바구니 사이드 드로어 */
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: -380px;
+  width: 360px;
+  max-width: 92vw;
+  height: 100vh;
+  background: #fff;
+  box-shadow: -6px 0 24px rgba(0, 0, 0, 0.15);
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.25s ease;
+}
+
+.cart-drawer.open {
+  right: 0;
+}
+
+.cart-header {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-header button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.cart-items {
+  list-style: none;
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.92rem;
+}
+
+.cart-footer {
+  padding: 18px 20px;
+  border-top: 1px solid var(--border-light);
+  background: var(--bg-cream);
+}
+
+.cart-footer select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+}
+
+.price-summary p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+}
+
+.discount-text { color: #d32f2f; }
+.total-text { font-size: 1.05rem; margin-top: 8px; }
+.full-width { width: 100%; margin-top: 12px; }
+
+/* 푸터 */
+.site-footer {
+  background: var(--brown-dark);
+  color: #e6dcd5;
+  padding: 36px 0;
+  font-size: 0.88rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+}
 
